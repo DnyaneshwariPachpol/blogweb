@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Blog | AI & Innovation</title>
+    <meta
+      name="description"
+      content="A modern blog featuring the latest discoveries, AI breakthroughs, and future technology insights."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">Nova<span>Blog</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#discoveries">Discoveries</a>
+          <a href="#insights">Insights</a>
+          <a href="#newsletter">Subscribe</a>
+        </nav>
+      </header>
+
+      <main id="home">
+        <section class="hero reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Latest discoveries • New AI technology</p>
+            <h1>Explore the ideas shaping tomorrow’s smartest world.</h1>
+            <p class="hero-text">
+              Discover compelling stories about AI, deep tech, science breakthroughs,
+              and the products redefining how we work and live.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#discoveries">Read latest stories</a>
+              <a class="btn btn-secondary" href="#newsletter">Join the newsletter</a>
+            </div>
+            <ul class="hero-highlights">
+              <li>Weekly research highlights</li>
+              <li>Expert product analysis</li>
+              <li>Future-ready insights</li>
+            </ul>
+          </div>
+
+          <div class="hero-card" aria-label="Featured AI insight panel">
+            <div class="card-badge">Featured</div>
+            <h3>AI agents are entering the workplace</h3>
+            <p>
+              From copilots to autonomous task runners, new systems are helping teams
+              move faster with less friction.
+            </p>
+            <div class="mini-stats">
+              <div>
+                <strong>42%</strong>
+                <span>faster drafting</span>
+              </div>
+              <div>
+                <strong>3x</strong>
+                <span>automated research</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-bar reveal">
+          <div>
+            <strong>120+</strong>
+            <span>curated articles</span>
+          </div>
+          <div>
+            <strong>25</strong>
+            <span>new discoveries this month</span>
+          </div>
+          <div>
+            <strong>4.9/5</strong>
+            <span>reader satisfaction</span>
+          </div>
+        </section>
+
+        <section id="discoveries" class="section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Trending now</p>
+            <h2>Fresh stories from science and AI</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="post-card">
+              <div class="post-tag">Discovery</div>
+              <h3>Quantum sensors sharpen medical imaging</h3>
+              <p>New sensing approaches are boosting precision for diagnostics and early detection.</p>
+              <a href="#">Read article</a>
+            </article>
+            <article class="post-card">
+              <div class="post-tag">AI</div>
+              <h3>Smarter copilots are changing product design</h3>
+              <p>Teams are using AI assistants to prototype, test, and iterate much faster.</p>
+              <a href="#">Read article</a>
+            </article>
+            <article class="post-card">
+              <div class="post-tag">Research</div>
+              <h3>Robotics learns real-world adaptability</h3>
+              <p>New training methods are giving machines better flexibility in unpredictable spaces.</p>
+              <a href="#">Read article</a>
+            </article>
+          </div>
+        </section>
+
+        <section id="insights" class="insight-section reveal">
+          <div class="insight-copy">
+            <p class="eyebrow">What matters now</p>
+            <h2>Why the latest AI wave feels different</h2>
+            <p>
+              This era is defined by practical tools, multimodal systems, and enterprise-ready automation.
+              The focus is shifting from hype to measurable outcomes.
+            </p>
+            <ul>
+              <li>Real-world deployment over experimental demos</li>
+              <li>Cross-functional teams building smarter workflows</li>
+              <li>More energy on safety, ethics, and transparency</li>
+            </ul>
+          </div>
+          <div class="insight-panel">
+            <h3>Editor’s pick</h3>
+            <p>
+              “The next big leap won’t come from one breakthrough alone — it will come from many small
+              improvements working together.”
+            </p>
+            <a class="btn btn-primary" href="#newsletter">Get the weekly briefing</a>
+          </div>
+        </section>
+
+        <section id="newsletter" class="newsletter reveal">
+          <div>
+            <p class="eyebrow">Stay updated</p>
+            <h2>Receive the best stories in your inbox each week.</h2>
+          </div>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> Nova Blog. Built for curious minds.</p>
+      </footer>
+    </div>
+
+    <script src="../Script.js"></script>
+  </body>
+</html>
